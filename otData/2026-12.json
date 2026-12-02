@@ -1,0 +1,21 @@
+{
+  "month": "2026-12",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-02T11:36:35+08:00",
+  "count": 1,
+  "records": [
+    {
+      "ATTDATE": "2026-12-02 08:05:01",
+      "ATTADDRESS": "深圳坪山中央大道北路",
+      "LOCATIONTYPE": "工业园打卡",
+      "STATUSCOLOR": [
+        255,
+        153,
+        0
+      ],
+      "ID": 1,
+      "_first_seen": "2026-12-02T11:36:33+08:00",
+      "_last_seen": "2026-12-02T11:36:33+08:00"
+    }
+  ]
+}
