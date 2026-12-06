@@ -1,9 +1,39 @@
 {
   "month": "2026-12",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-04T23:01:11+08:00",
-  "count": 9,
+  "updated_at": "2026-12-07T00:12:00+08:00",
+  "count": 12,
   "records": [
+    {
+      "ATTDATE": "2026-12-01 08:21:00",
+      "ATTADDRESS": "",
+      "LOCATIONTYPE": "手动补录",
+      "STATUSCOLOR": null,
+      "SOURCE": "manual",
+      "SEQ": 1,
+      "_first_seen": "2026-12-07T00:12:00+08:00",
+      "_last_seen": "2026-12-07T00:12:00+08:00"
+    },
+    {
+      "ATTDATE": "2026-12-01 12:30:00",
+      "ATTADDRESS": "",
+      "LOCATIONTYPE": "手动补录",
+      "STATUSCOLOR": null,
+      "SOURCE": "manual",
+      "SEQ": 2,
+      "_first_seen": "2026-12-07T00:12:00+08:00",
+      "_last_seen": "2026-12-07T00:12:00+08:00"
+    },
+    {
+      "ATTDATE": "2026-12-01 20:38:00",
+      "ATTADDRESS": "",
+      "LOCATIONTYPE": "手动补录",
+      "STATUSCOLOR": null,
+      "SOURCE": "manual",
+      "SEQ": 3,
+      "_first_seen": "2026-12-07T00:12:00+08:00",
+      "_last_seen": "2026-12-07T00:12:00+08:00"
+    },
     {
       "ATTDATE": "2026-12-02 08:05:01",
       "ATTADDRESS": "深圳坪山中央大道北路",
